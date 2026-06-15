@@ -1,0 +1,4 @@
+model,accuracy,best_parameters
+support_vector_machine,0.9824561403508771,"{'classifier__C': 0.5, 'classifier__kernel': 'linear'}"
+logistic_regression,0.9736842105263158,"{'classifier__C': 0.1, 'classifier__solver': 'liblinear'}"
+random_forest,0.9649122807017544,"{'max_depth': None, 'min_samples_split': 2, 'n_estimators': 100}"

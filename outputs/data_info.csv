@@ -1,0 +1,32 @@
+column,dtype,missing_values,non_null_count
+mean radius,float64,0,569
+mean texture,float64,0,569
+mean perimeter,float64,0,569
+mean area,float64,0,569
+mean smoothness,float64,0,569
+mean compactness,float64,0,569
+mean concavity,float64,0,569
+mean concave points,float64,0,569
+mean symmetry,float64,0,569
+mean fractal dimension,float64,0,569
+radius error,float64,0,569
+texture error,float64,0,569
+perimeter error,float64,0,569
+area error,float64,0,569
+smoothness error,float64,0,569
+compactness error,float64,0,569
+concavity error,float64,0,569
+concave points error,float64,0,569
+symmetry error,float64,0,569
+fractal dimension error,float64,0,569
+worst radius,float64,0,569
+worst texture,float64,0,569
+worst perimeter,float64,0,569
+worst area,float64,0,569
+worst smoothness,float64,0,569
+worst compactness,float64,0,569
+worst concavity,float64,0,569
+worst concave points,float64,0,569
+worst symmetry,float64,0,569
+worst fractal dimension,float64,0,569
+target,int64,0,569

@@ -1,0 +1,17 @@
+[project]
+name = "breast-cancer-ml-project"
+version = "1.0.0"
+description = "OOP supervised machine learning project for UCI Breast Cancer Wisconsin Diagnostic data."
+requires-python = ">=3.10"
+dependencies = [
+    "joblib>=1.4.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "pytest>=8.0.0",
+    "scikit-learn>=1.4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
